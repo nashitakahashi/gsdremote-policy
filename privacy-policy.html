@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プライバシーポリシー - GSDRemote</title>
+    <title>プライバシーポリシー / Privacy Policy - GSD Remote</title>
     <style>
         :root {
             --primary-color: #2563eb;
@@ -84,67 +84,152 @@
             border-top: 1px solid var(--border-color);
             padding-top: 20px;
         }
+        .lang { font-size: 0.95rem; margin-bottom: 24px; }
+        .lang a { color: var(--primary-color); }
+        section + section { margin-top: 64px; }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h1>プライバシーポリシー (Privacy Policy)</h1>
-    
+<p class="lang"><a href="#ja">日本語</a> | <a href="#en">English</a></p>
+
+<section id="ja" lang="ja">
+    <h1>プライバシーポリシー</h1>
     <div class="meta-box">
         <p><strong>制定日:</strong> 2026年11月19日</p>
-        <p><strong>対象アプリ:</strong> GSDRemote（パッケージ名: <span class="code">com.gsd.gsdremote</span>）</p>
+        <p><strong>最終改定日:</strong> 2026年12月25日</p>
+        <p><strong>対象アプリ:</strong> GSD Remote（パッケージ名: <span class="code">com.gsd.remote</span>）</p>
         <p><strong>提供者:</strong> エヌティラボ</p>
     </div>
+    <p>本プライバシーポリシーは、エヌティラボ（以下「当方」）が提供する Android アプリケーション「GSD Remote」（以下「本アプリ」）における、利用者の情報の取り扱いについて定めたものです。</p>
+    <p><strong>当方は、本アプリを通じて利用者の情報を収集しません。</strong>本アプリに、当方のサーバーへ情報を送る機能はありません。</p>
 
-    <p>本プライバシーポリシーは、エヌティラボ（以下「当方」）が提供する Android アプリケーション「GSDRemote」（以下「本アプリ」）における、利用者情報の取り扱いについて定めたものです。</p>
-
-    <h2>1. 取得する情報および利用目的</h2>
-    <p>本アプリは、同一ローカルネットワーク（Wi-Fi等）上に存在する対応スイッチャー機器（GoStream Deck, Duet, Duet 8 ISO, Omni 12i 等）を操作するためのリモートコントローラーアプリケーションです。</p>
-
-    <h3>(1) ローカルネットワーク通信（GSP 通信）</h3>
+    <h2>1. 本アプリが行う通信</h2>
+    <p>本アプリは、対応するビデオスイッチャー（GoStream シリーズ）を操作するためのリモートコントローラーです。次の通信を行います。</p>
+    <h3>(1) スイッチャーとの通信</h3>
     <ul>
-        <li><strong>利用目的:</strong> 指定された IP アドレスのスイッチャー機器との間で機器制御コマンド（PGM/PVW 切替、トランジション、オーディオミキサー制御、機器状態取得等）を送受信するために利用します。</li>
-        <li><strong>取り扱い:</strong> 通信は利用者のプライベートネットワーク（LAN内）でのみ行われ、外部のサーバーや第三者に送信されることは一切ありません。</li>
+        <li>利用者が指定したスイッチャーに直接接続し、操作の命令、設定の値、機器の状態、利用者が選んだ画像・動画などのファイルを送受信します。</li>
+        <li>通常は、同じローカルネットワーク（LAN）内で通信します。利用者がインターネット上のアドレス（グローバル IP アドレスやホスト名）を接続先に指定した場合は、インターネットを経由して通信します。</li>
+        <li>スイッチャーとの通信は暗号化されません。インターネットを経由して使う場合は、VPN の利用をおすすめします。</li>
+    </ul>
+    <h3>(2) スイッチャーの検索</h3>
+    <ul>
+        <li>利用者が自動検索を行ったときに、同じローカルネットワーク内の機器に問い合わせて、スイッチャーを探します。見つけた機器の情報を当方が受け取ることはありません。</li>
+    </ul>
+    <h3>(3) パソコンなどとのファイルの受け渡し</h3>
+    <ul>
+        <li>本アプリの Settings タブを開いている間、同じネットワーク内の機器から、本アプリのプリセット用のフォルダに接続して、ファイルを読み書きできます（FTP、ポート 2121、パスワードなし）。Settings タブを離れると停止します。</li>
+        <li>信頼できないネットワークでは、Settings タブを開いたままにしないでください。</li>
     </ul>
 
-    <h3>(2) 端末内ストレージへの保存情報（設定データ）</h3>
+    <h2>2. 端末に保存する情報</h2>
+    <p>次回も同じ設定で使えるように、次の情報を利用者の端末に保存します。</p>
     <ul>
-        <li><strong>保存する情報:</strong> アプリ内で設定した機器の接続先 IP アドレス、ボタン表示名（ラベル / shortName）、画面配置やレイアウトプリセット等の設定値。</li>
-        <li><strong>利用目的:</strong> 次回起動時に以前の設定を復元し、利用者の利便性を向上させるためにのみ使用します。</li>
-        <li><strong>取り扱い:</strong> これらのデータは利用者の端末内（ローカルストレージ）にのみ保存され、開発者を含む外部へ送信されることはありません。</li>
+        <li>スイッチャーの名前、接続先の IP アドレスまたはホスト名、ポート番号</li>
+        <li>ボタンの表示名、画面の配置、テンプレートやプリセットなどの設定</li>
+        <li><strong>配信先のサーバーとストリームキーの履歴（直近 3 件）</strong>。暗号化せずに、本アプリ専用の保存領域に保存します。ストリームキーは画面にもそのまま表示されます。</li>
+    </ul>
+    <p>端末のバックアップ機能が有効な場合、これらの情報は、Android の機能によって利用者自身の Google アカウントにバックアップされることがあります。バックアップの有無は、端末の設定で変更できます。当方がバックアップの内容を見ることはできません。</p>
+    <h3>情報の削除</h3>
+    <p>本アプリのデータを消去するか、本アプリをアンインストールすると、本アプリ専用の保存領域にある情報は削除されます。端末のダウンロード フォルダなどに置いたファイル、スイッチャーに保存した設定、Google アカウントのバックアップは、それぞれの場所で削除してください。</p>
+
+    <h2>3. 収集しない情報</h2>
+    <p>当方は、氏名、メールアドレス、電話番号、位置情報、連絡先、写真、音声などの個人情報や、端末を識別する情報を収集しません。端末内の画像・動画は、利用者が選んだファイルだけを読み取り、利用者が指定したスイッチャーに送ります。</p>
+    <p>本アプリには、次のものは含まれていません。</p>
+    <ul>
+        <li>広告、広告のためのトラッキング</li>
+        <li>アクセス解析</li>
+        <li>当方へのクラッシュレポートの自動送信</li>
+    </ul>
+    <p>なお、Google Play での購入、インストール、評価、クラッシュの記録などは、Google が自社のプライバシーポリシーに従って取り扱います。当方は、Google Play から提供される統計情報や不具合の情報を見ることがあります。</p>
+
+    <h2>4. 第三者への提供</h2>
+    <p>当方は利用者の情報を収集しないため、第三者に提供することもありません。</p>
+
+    <h2>5. 本アプリが使用する権限</h2>
+    <ul>
+        <li><strong>インターネット接続（<span class="code">android.permission.INTERNET</span>）:</strong> スイッチャーとの通信と、ファイルの受け渡しに使用します。</li>
+        <li><strong>ネットワーク状態の取得（<span class="code">android.permission.ACCESS_NETWORK_STATE</span>）:</strong> ネットワークの接続状態の確認に使用します。</li>
     </ul>
 
-    <h3>(3) 個人情報・識別子の非収集</h3>
-    <p>本アプリは、利用者の氏名、メールアドレス、電話番号、位置情報（GPS）、連絡先、写真、マイク音声（実音の録音等）などの<strong>個人を特定できる情報や機密性の高いデータを一切収集・送信いたしません</strong>。</p>
-
-    <h2>2. 外部送信・第三者提供・情報収集モジュール</h2>
-    <p>本アプリでは、利用者のプライバシーを最大限尊重するため、以下を行っておりません：</p>
-    <ul>
-        <li><strong>広告の表示および広告トラッキング:</strong> 広告配信ネットワークSDK等は一切含まれていません。</li>
-        <li><strong>アクセス解析ツールの導入:</strong> Firebase Analytics, Google Analytics 等の第三者解析モジュールは組み込まれていません。</li>
-        <li><strong>第三者への情報提供:</strong> 外部サーバーへのデータ送信を行わないため、いかなる第三者にも情報を提供・共有いたしません。</li>
-    </ul>
-
-    <h2>3. アプリが要求する権限について</h2>
-    <p>本アプリは、以下の権限を利用します：</p>
-    <ul>
-        <li><strong>インターネット接続 (<span class="code">android.permission.INTERNET</span>):</strong><br>
-        ローカルネットワーク上のスイッチャー機器（ポート 19010 等）と TCP ソケット通信を行うために必要となります。</li>
-        <li><strong>ネットワーク状態の取得 (<span class="code">android.permission.ACCESS_NETWORK_STATE</span>):</strong><br>
-        Wi-Fi接続状態の確認など、機器との通信可否を判断するために利用します。</li>
-    </ul>
-
-    <h2>4. お問い合わせ窓口</h2>
-    <p>本プライバシーポリシーや本アプリにおけるデータの取り扱いに関するご質問・ご意見がございましたら、以下までお問い合わせください。</p>
+    <h2>6. お問い合わせ</h2>
     <p><strong>提供者:</strong> エヌティラボ<br>
-    <strong>連絡先メールアドレス:</strong> <a href="mailto:ntlab@ntlab.jp">ntlab@ntlab.jp</a></p>
+    <strong>メールアドレス:</strong> <a href="mailto:ntlab@ntlab.jp">ntlab@ntlab.jp</a></p>
 
-    <h2>5. プライバシーポリシーの改定</h2>
-    <p>本プライバシーポリシーは、法令の改正やアプリの機能変更等に伴い、改定される場合があります。重要な変更がある場合には、アプリ内または配信ページ等にて告知いたします。</p>
+    <h2>7. 改定</h2>
+    <p>本プライバシーポリシーは、法令の改正や本アプリの機能の変更に合わせて改定することがあります。改定した場合は、このページに掲載し、最終改定日を更新します。</p>
+</section>
+
+<section id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <div class="meta-box">
+        <p><strong>Effective:</strong> November 19, 2026</p>
+        <p><strong>Last updated:</strong> December 25, 2026</p>
+        <p><strong>App:</strong> GSD Remote (package name: <span class="code">com.gsd.remote</span>)</p>
+        <p><strong>Provider:</strong> NT Lab</p>
+    </div>
+    <p>This policy explains how the Android app GSD Remote (the "app"), provided by NT Lab ("we"), handles your information.</p>
+    <p><strong>We do not collect your information through the app.</strong> The app has no function that sends information to servers of ours.</p>
+
+    <h2>1. Connections the app makes</h2>
+    <p>The app is a remote controller for supported video switchers (GoStream series). It makes the following connections.</p>
+    <h3>(1) To your switcher</h3>
+    <ul>
+        <li>The app connects directly to the switcher you specify. It exchanges control commands, settings, device status, and files such as images and videos that you choose.</li>
+        <li>Normally this takes place within your local network (LAN). If you enter an internet address (a global IP address or host name), the connection goes over the internet.</li>
+        <li>The connection to the switcher is not encrypted. We recommend a VPN when you connect over the internet.</li>
+    </ul>
+    <h3>(2) Searching for switchers</h3>
+    <ul>
+        <li>When you start the automatic search, the app queries devices on your local network to find switchers. We do not receive any information about the devices it finds.</li>
+    </ul>
+    <h3>(3) Exchanging files with a computer</h3>
+    <ul>
+        <li>While the app's Settings tab is open, devices on the same network can read and write files in the app's presets folder (FTP, port 2121, no password). This stops when you leave the Settings tab.</li>
+        <li>Do not leave the Settings tab open on a network you do not trust.</li>
+    </ul>
+
+    <h2>2. Information stored on your device</h2>
+    <p>The app stores the following on your device so that your settings are kept for the next time.</p>
+    <ul>
+        <li>Names, IP addresses or host names, and port numbers of your switchers</li>
+        <li>Button names, screen layout, templates, presets and other settings</li>
+        <li><strong>A history of the last three streaming servers and stream keys.</strong> These are stored unencrypted in the app's private storage. Stream keys are also shown in plain text on the screen.</li>
+    </ul>
+    <p>If backup is turned on for your device, Android may back up this information to your own Google Account. You can change this in the device settings. We cannot see your backups.</p>
+    <h3>Deleting the information</h3>
+    <p>Clearing the app's data or uninstalling the app deletes the information in the app's private storage. Files in shared folders on the device, such as Download, settings saved on the switcher, and backups in your Google Account have to be deleted where they are stored.</p>
+
+    <h2>3. Information we do not collect</h2>
+    <p>We do not collect personal information such as your name, email address, phone number, location, contacts, photos or audio, or information that identifies your device. The app reads only the images and videos you choose, and sends them to the switcher you specify.</p>
+    <p>The app does not contain:</p>
+    <ul>
+        <li>Advertising or advertising tracking</li>
+        <li>Analytics</li>
+        <li>Automatic crash reporting to us</li>
+    </ul>
+    <p>Google handles purchases, installs, ratings and crash records on Google Play under its own privacy policy. We may see statistics and crash information that Google Play provides to developers.</p>
+
+    <h2>4. Sharing with third parties</h2>
+    <p>Because we do not collect your information, we do not share it with third parties.</p>
+
+    <h2>5. Permissions</h2>
+    <ul>
+        <li><strong>Internet access (<span class="code">android.permission.INTERNET</span>):</strong> used to communicate with the switcher and to exchange files.</li>
+        <li><strong>Network state (<span class="code">android.permission.ACCESS_NETWORK_STATE</span>):</strong> used to check the network connection.</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p><strong>Provider:</strong> NT Lab<br>
+    <strong>Email:</strong> <a href="mailto:ntlab@ntlab.jp">ntlab@ntlab.jp</a></p>
+
+    <h2>7. Changes</h2>
+    <p>We may update this policy when laws or the app's functions change. Updates are posted on this page with a new "Last updated" date.</p>
+</section>
 
     <footer>
-        &copy; 2026 エヌティラボ (GSDRemote). All rights reserved.
+        &copy; 2026 エヌティラボ / NT Lab (GSD Remote). All rights reserved.
     </footer>
 </div>
 
